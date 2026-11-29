@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-11-28",
+  "fetched_at": "2026-11-29",
   "user": "SuperHuyGaming",
   "created_year": 2022,
   "public_repos": 24,
   "stars_earned": 6,
   "followers": 4,
-  "active_days_year": 57,
-  "last_year_contributions": 784,
-  "all_time_contributions": 924,
-  "current_streak": 1,
+  "active_days_year": 58,
+  "last_year_contributions": 789,
+  "all_time_contributions": 929,
+  "current_streak": 2,
   "current_streak_start": "2026-11-27",
   "longest_streak": 11,
   "repo_stars": {
@@ -38,12 +38,8 @@
     "mech-royale": 0
   },
   "calendar_6m": {
-    "total": 775,
+    "total": 780,
     "days": [
-      {
-        "date": "2026-05-30",
-        "count": 0
-      },
       {
         "date": "2026-05-31",
         "count": 0
@@ -770,41 +766,17 @@
       },
       {
         "date": "2026-11-28",
+        "count": 5
+      },
+      {
+        "date": "2026-11-29",
         "count": 0
       }
     ]
   },
   "calendar_12m": {
-    "total": 784,
+    "total": 789,
     "days": [
-      {
-        "date": "2025-11-23",
-        "count": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0
@@ -2259,13 +2231,17 @@
       },
       {
         "date": "2026-11-28",
+        "count": 5
+      },
+      {
+        "date": "2026-11-29",
         "count": 0
       }
     ]
   },
   "yearly": {
     "2026": {
-      "total": 784,
+      "total": 789,
       "days": [
         {
           "date": "2026-01-01",
@@ -3593,6 +3569,10 @@
         },
         {
           "date": "2026-11-28",
+          "count": 5
+        },
+        {
+          "date": "2026-11-29",
           "count": 0
         }
       ]

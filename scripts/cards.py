@@ -62,7 +62,7 @@ def _wrap_text(text: str, max_chars: int) -> list[str]:
 def render_hero(profile: dict[str, Any], t: dict[str, str], theme: str, phone: bool = False) -> str:
     focus_icons = ["fullstack", "agents", "ml", "dl"]
     snapshot = [
-        ("grad", "B.S. CS '26 · 3.94 GPA", "M.S. ML starting Jan '27"),
+        ("grad", "B.S. CS '26 · 3.95 GPA", "Summa Cum Laude · M.S. ML '27"),
         ("work", "SWE Intern @ Deepiri", "AI bug-tracing agent"),
         ("shuttle", "GMU Badminton App", "Founder · 500+ players"),
     ]

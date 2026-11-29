@@ -55,8 +55,8 @@
     <path d="M24 12v7" stroke="#B08A2E" stroke-width="2.4" stroke-linecap="round"/>
     <circle cx="24" cy="20" r="2" fill="#B08A2E" stroke="#06120D" stroke-width="1.5"/>
   </g>
-  <text x="660" y="74" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#13221B">B.S. CS &#x27;26 · 3.94 GPA</text>
-  <text x="660" y="91" font-family="'JetBrains Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#4F6358">M.S. ML starting Jan &#x27;27</text>
+  <text x="660" y="74" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#13221B">B.S. CS &#x27;26 · 3.95 GPA</text>
+  <text x="660" y="91" font-family="'JetBrains Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#4F6358">Summa Cum Laude · M.S. ML &#x27;27</text>
   <rect x="614.5" y="116.5" width="38" height="38" rx="10" fill="#13221B"/>
   <rect x="612" y="114" width="38" height="38" rx="10" fill="#FFFFFF" stroke="#13221B" stroke-width="1.8"/>
   <g transform="translate(617.0,119.0) scale(1.000)">

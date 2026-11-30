@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-11-29",
+  "fetched_at": "2026-11-30",
   "user": "SuperHuyGaming",
   "created_year": 2022,
   "public_repos": 24,
   "stars_earned": 6,
   "followers": 4,
   "active_days_year": 59,
-  "last_year_contributions": 792,
-  "all_time_contributions": 932,
+  "last_year_contributions": 845,
+  "all_time_contributions": 985,
   "current_streak": 3,
   "current_streak_start": "2026-11-27",
   "longest_streak": 11,
@@ -38,12 +38,8 @@
     "mech-royale": 0
   },
   "calendar_6m": {
-    "total": 783,
+    "total": 836,
     "days": [
-      {
-        "date": "2026-05-31",
-        "count": 0
-      },
       {
         "date": "2026-06-01",
         "count": 0
@@ -762,20 +758,24 @@
       },
       {
         "date": "2026-11-27",
-        "count": 8
+        "count": 19
       },
       {
         "date": "2026-11-28",
-        "count": 5
+        "count": 29
       },
       {
         "date": "2026-11-29",
-        "count": 3
+        "count": 21
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
       }
     ]
   },
   "calendar_12m": {
-    "total": 792,
+    "total": 845,
     "days": [
       {
         "date": "2025-11-30",
@@ -2227,21 +2227,25 @@
       },
       {
         "date": "2026-11-27",
-        "count": 8
+        "count": 19
       },
       {
         "date": "2026-11-28",
-        "count": 5
+        "count": 29
       },
       {
         "date": "2026-11-29",
-        "count": 3
+        "count": 21
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
       }
     ]
   },
   "yearly": {
     "2026": {
-      "total": 792,
+      "total": 845,
       "days": [
         {
           "date": "2026-01-01",
@@ -3565,15 +3569,19 @@
         },
         {
           "date": "2026-11-27",
-          "count": 8
+          "count": 19
         },
         {
           "date": "2026-11-28",
-          "count": 5
+          "count": 29
         },
         {
           "date": "2026-11-29",
-          "count": 3
+          "count": 21
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ]
     },

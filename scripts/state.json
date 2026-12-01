@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-11-30",
+  "fetched_at": "2026-12-01",
   "user": "SuperHuyGaming",
   "created_year": 2022,
   "public_repos": 24,
   "stars_earned": 6,
   "followers": 4,
-  "active_days_year": 59,
-  "last_year_contributions": 845,
-  "all_time_contributions": 985,
-  "current_streak": 3,
+  "active_days_year": 60,
+  "last_year_contributions": 849,
+  "all_time_contributions": 989,
+  "current_streak": 4,
   "current_streak_start": "2026-11-27",
   "longest_streak": 11,
   "repo_stars": {
@@ -38,12 +38,8 @@
     "mech-royale": 0
   },
   "calendar_6m": {
-    "total": 836,
+    "total": 840,
     "days": [
-      {
-        "date": "2026-06-01",
-        "count": 0
-      },
       {
         "date": "2026-06-02",
         "count": 0
@@ -766,16 +762,20 @@
       },
       {
         "date": "2026-11-29",
-        "count": 21
+        "count": 23
       },
       {
         "date": "2026-11-30",
+        "count": 2
+      },
+      {
+        "date": "2026-12-01",
         "count": 0
       }
     ]
   },
   "calendar_12m": {
-    "total": 845,
+    "total": 849,
     "days": [
       {
         "date": "2025-11-30",
@@ -2235,17 +2235,21 @@
       },
       {
         "date": "2026-11-29",
-        "count": 21
+        "count": 23
       },
       {
         "date": "2026-11-30",
+        "count": 2
+      },
+      {
+        "date": "2026-12-01",
         "count": 0
       }
     ]
   },
   "yearly": {
     "2026": {
-      "total": 845,
+      "total": 849,
       "days": [
         {
           "date": "2026-01-01",
@@ -3577,10 +3581,14 @@
         },
         {
           "date": "2026-11-29",
-          "count": 21
+          "count": 23
         },
         {
           "date": "2026-11-30",
+          "count": 2
+        },
+        {
+          "date": "2026-12-01",
           "count": 0
         }
       ]

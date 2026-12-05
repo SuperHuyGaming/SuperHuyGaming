@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-04",
+  "fetched_at": "2026-12-05",
   "user": "SuperHuyGaming",
   "created_year": 2022,
-  "public_repos": 24,
-  "stars_earned": 6,
+  "public_repos": 23,
+  "stars_earned": 4,
   "followers": 4,
-  "active_days_year": 67,
-  "last_year_contributions": 1082,
-  "all_time_contributions": 1222,
-  "current_streak": 7,
+  "active_days_year": 68,
+  "last_year_contributions": 1180,
+  "all_time_contributions": 1320,
+  "current_streak": 8,
   "current_streak_start": "2026-11-27",
   "longest_streak": 16,
   "repo_stars": {
@@ -24,11 +24,10 @@
     "FireForce": 0,
     "Resume": 0,
     "swe432htruon5": 0,
-    "NVIS-Website": 1,
+    "NVIS-Website": 0,
     "ReactRoutes": 0,
     "YouTube_videos": 0,
-    "HuyResume": 0,
-    "csconfs": 1,
+    "csconfs": 0,
     "GMU-Badminton-App": 3,
     "badminton-tournament-finder": 0,
     "Syllabus-Searcher": 1,
@@ -38,12 +37,8 @@
     "mech-royale": 0
   },
   "calendar_6m": {
-    "total": 1073,
+    "total": 1171,
     "days": [
-      {
-        "date": "2026-06-05",
-        "count": 0
-      },
       {
         "date": "2026-06-06",
         "count": 0
@@ -766,16 +761,20 @@
       },
       {
         "date": "2026-12-03",
-        "count": 67
+        "count": 71
       },
       {
         "date": "2026-12-04",
+        "count": 94
+      },
+      {
+        "date": "2026-12-05",
         "count": 0
       }
     ]
   },
   "calendar_12m": {
-    "total": 1082,
+    "total": 1180,
     "days": [
       {
         "date": "2025-11-30",
@@ -2251,17 +2250,21 @@
       },
       {
         "date": "2026-12-03",
-        "count": 67
+        "count": 71
       },
       {
         "date": "2026-12-04",
+        "count": 94
+      },
+      {
+        "date": "2026-12-05",
         "count": 0
       }
     ]
   },
   "yearly": {
     "2026": {
-      "total": 1082,
+      "total": 1180,
       "days": [
         {
           "date": "2026-01-01",
@@ -3609,10 +3612,14 @@
         },
         {
           "date": "2026-12-03",
-          "count": 67
+          "count": 71
         },
         {
           "date": "2026-12-04",
+          "count": 94
+        },
+        {
+          "date": "2026-12-05",
           "count": 0
         }
       ]

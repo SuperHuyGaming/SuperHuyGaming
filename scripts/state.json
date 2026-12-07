@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06",
+  "fetched_at": "2026-12-07",
   "user": "SuperHuyGaming",
   "created_year": 2022,
   "public_repos": 23,
@@ -8,8 +8,8 @@
   "active_days_year": 69,
   "last_year_contributions": 1232,
   "all_time_contributions": 1372,
-  "current_streak": 9,
-  "current_streak_start": "2026-11-27",
+  "current_streak": 0,
+  "current_streak_start": null,
   "longest_streak": 16,
   "repo_stars": {
     "SuperHuyGaming": 0,
@@ -39,10 +39,6 @@
   "calendar_6m": {
     "total": 1223,
     "days": [
-      {
-        "date": "2026-06-07",
-        "count": 0
-      },
       {
         "date": "2026-06-08",
         "count": 0
@@ -769,6 +765,10 @@
       },
       {
         "date": "2026-12-06",
+        "count": 0
+      },
+      {
+        "date": "2026-12-07",
         "count": 0
       }
     ]
@@ -2235,6 +2235,10 @@
       {
         "date": "2026-12-06",
         "count": 0
+      },
+      {
+        "date": "2026-12-07",
+        "count": 0
       }
     ]
   },
@@ -3600,6 +3604,10 @@
         },
         {
           "date": "2026-12-06",
+          "count": 0
+        },
+        {
+          "date": "2026-12-07",
           "count": 0
         }
       ]

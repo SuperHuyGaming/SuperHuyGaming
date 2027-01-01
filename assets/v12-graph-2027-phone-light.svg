@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="316" viewBox="0 0 440 316" fill="none" role="img">
+  <title>0 contributions in 2027</title>
+  <defs>
+    <pattern id="hm-grid-2027-light-p" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#C9DDD2" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect x="5" y="5" width="433.5" height="309.5" rx="16" fill="#13221B"/>
+  <rect x="1.5" y="1.5" width="433.5" height="309.5" rx="16" fill="#F1F6F3" stroke="#13221B" stroke-width="2"/>
+  <rect x="2.5" y="2.5" width="431.5" height="307.5" rx="15" fill="url(#hm-grid-2027-light-p)"/>
+  <rect x="18" y="18" width="412" height="284" rx="13" fill="#13221B"/>
+  <rect x="14" y="14" width="412" height="284" rx="13" fill="#FFFFFF" stroke="#13221B" stroke-width="2"/>
+  <text x="30" y="48" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="18" font-weight="800" fill="#13221B">0</text>
+  <text x="48.3" y="47" font-family="'JetBrains Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#4F6358">contributions in 2027</text>
+  <text x="207.5" y="76" font-family="'JetBrains Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4F6358">Jan</text>
+  <rect x="207.5" y="223.5" width="25.0" height="25.0" rx="4" fill="#E6EFEA"/>
+</svg>
